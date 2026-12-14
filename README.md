@@ -8,6 +8,20 @@ I build applied language-model systems. During an internship at the Institute of
 
 ## Projects
 
+### [Bubble Treehouse · 泡泡树屋](https://github.com/Hydra0529/BubbleTreehouse)
+
+Rebuilt an Android app for emotional support using Kotlin and FastAPI, with a Qwen2.5-VL-7B adapter fine-tuned using LoRA. The online walkthrough shows the app, training records, and backend safeguards.
+
+使用 Kotlin 和 FastAPI 重建的 Android 情绪支持应用，基于 Qwen2.5-VL-7B 进行 LoRA 微调。在线导览展示应用界面、训练记录与后端保护机制。
+
+- [Online walkthrough / 在线导览](https://hydra0529.github.io/BubbleTreehouse/)
+
+### Echo Station · 回声维修站
+
+A Godot 4 turn-based 3D puzzle game with 20 levels across two chapters. Players coordinate echoes that replay earlier moves to solve puzzles involving timed doors, pressure plates, and crates. The project has a browser demo and a Windows launcher. The source repository is private.
+
+用 Godot 4 制作的回合制 3D 解谜游戏，共两章 20 关。玩家利用会延迟复演动作的回声，与限时门、踏板和箱子配合解谜。项目已制作网页试玩版和 Windows 启动包，源码仓库为私有。
+
 ### [OA Approval AI Agent](https://github.com/Hydra0529/OA-Approval-Agent)
 
 Reads policy PDFs and builds a portfolio, a department calendar, an SLA timeline, and a BPMN diagram for each request. FastAPI and React. The path and the due date come from a deterministic engine. The model reads documents and writes the explanation.
